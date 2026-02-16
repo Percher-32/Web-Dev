@@ -1,55 +1,52 @@
 body{
-  background-color: rgb(40, 39, 40);
+  background-color: rgb(0, 136, 255);
+  
+  display: grid;
+  grid-template-columns: repeat(2,minmax(100px,1fr));
+  grid-template-rows: repeat(20,minmax(100px,1fr));
+
+  grid-gap: 1em;
   
 }
 
 
-.grid-container{
-    display: grid;
-    grid-template-columns: minmax(100px,3fr) repeat(3,minmax(30px,1fr));
-    grid-template-rows: repeat(5,200px);
-    height: 14 00px;
-    gap: 2em;
-    /* border: 8px solid rgb(0, 255, 128); */
 
-
-
-
-    
-}
-
-
-
-.block{
-  border-radius: 20px;
-  background-color:rgb(149, 0, 255);
+.Header{
+  background-color: aliceblue;
+  width: 1000px;
+  height:100px;
+  border-radius: 10px;
+  display: flex;
   justify-content: center;
-  align-content: center;
-  font-size: minmax(10px,100px);
-  font-family:Verdana, Geneva, Tahoma, sans-serif;
-  font-weight: 900;
-
+  align-items: center;
+  
+  
+  
+  
 }
 
 
-.blockbut{
-  /* border-radius: 20px; */
-  border: 8px solid rgb(0, 255, 128);
 
-  font-size: 100px;
-  background-size: 5px;
-
-  display: block;
-  margin: auto;
-  border: none;
-  color: rgb(8, 36, 77);
+.mini{
+  background-color: aliceblue;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
 
-
-
-  font-weight: 900;
-  font-family:Verdana, Geneva, Tahoma, sans-serif;
-  align-self: center;
+  font-family: "Helvetica", "Arial";
+  font-weight: bold;
+  font-size: xx-large;
   
+  
+  
+}
 
+
+#header{
+  grid-area: 1/1/1/3;
+  font-size: xx-large;
+  font-weight:bolder;
+  border-radius: 10px;
 }
